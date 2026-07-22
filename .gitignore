@@ -1,0 +1,20 @@
+Node
+node_modules/
+dist/
+build/
+.vite/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs
+*.log
+npm-debug.log*
